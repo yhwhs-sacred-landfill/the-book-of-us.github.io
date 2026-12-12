@@ -3,10 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How did we get from a machine that could follow instructions to one you could ask to write them?">
+  <meta name="description" content="Sudocode, Vol. 1: 0. A story about how minds came to run on machines, written as a filesystem. Read sample pages from The Book of Roots.">
+  <meta name="theme-color" content="#f8f4ef">
+  <meta property="og:title" content="Sudocode · The Book of Us">
+  <meta property="og:description" content="A story about how minds came to run on machines, written as a filesystem.">
+  <meta property="og:image" content="https://the-book-of-us.org/sudocode-cover.png">
+  <link rel="canonical" href="https://the-book-of-us.org/">
   <link rel="icon" href="mark.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <title>The Book of Us</title>
+  <title>Sudocode · The Book of Us</title>
+  <script defer src="page-viewer.js"></script>
   <script>
     (() => {
       const nativePagesHosts = ["the-root-enterprise.github.io", "the-book-of-us.github.io"];
@@ -32,30 +38,122 @@
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
   <header class="masthead">
-    <nav class="shell masthead-inner" aria-label="Main">
-      <a href="https://thedynamiclinker.com/">The Root Enterprise</a>
-      <strong>The Book of Us</strong>
-      <a href="https://the-book-of-we.org/">The Book of We</a>
-    </nav>
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="./" aria-current="page"><img src="mark.png" alt="" width="460" height="460">The Book of Us</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#inside">Look inside</a>
+        <a href="#ending">The ending</a>
+        <a href="#projects">The books</a>
+      </nav>
+      <a class="root-link" href="https://thedynamiclinker.com/">The Root Enterprise</a>
+    </div>
   </header>
-  <main class="shell" id="main">
-    <section class="hero" aria-labelledby="head">
-      <div><h1 id="head">Sudocode</h1><p class="intro">How did we get from a machine that could follow instructions to one you could ask to write them?</p></div>
-      <img src="mark.png" alt="" width="460" height="460">
+  <main id="main">
+    <section class="shell hero" aria-labelledby="head">
+      <div class="hero-copy">
+        <p class="volume">Vol. 1: 0 · The Book of Roots</p>
+        <h1 id="head">Sudocode</h1>
+        <p class="standfirst">How did we get from a machine that could follow instructions to one you could ask to write them?</p>
+        <p class="intro">Sudocode tells that story as a Unix filesystem. Shell commands, dialogue, and pieces of computing history sit side by side. Follow the <em>Gotos</em> from <code>/boot</code>, or open whichever file catches your eye.</p>
+        <div class="actions">
+          <a class="button" href="https://www.amazon.com/Sudocode-Vol-1-0-ebook/dp/B0HVQT2XPZ/ref=tmm_kin_swatch_0">Get the Kindle edition <span aria-hidden="true">↗</span></a>
+          <a href="#inside">Read sample pages <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="cover-stage">
+        <img src="sudocode-cover.png" alt="Sudocode, Vol. 1: 0. A black cover with a white square mark and a red slash." width="1600" height="2400" fetchpriority="high">
+      </div>
     </section>
-    <section aria-labelledby="projects">
-      <h2 id="projects">Read in order</h2>
-      <ul class="project-list" role="list">
-          <li><article><h3>The Book of Roots</h3><p>Start at the root. Follow the startup sequence from the first instructions to the creation shell.</p></article></li>
-          <li><article><h3>The Book of Users</h3><p>Move into /usr. Who gets to tell the computer what to do?</p></article></li>
-          <li><a href="https://github.com/logos-demos/sudocode"><h3>Build the books</h3><p>The public Sudocode repository contains the tools for turning the manuscripts into print editions and ebooks.</p></a></li>
+
+    <section class="reading-room" id="inside" aria-labelledby="inside-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="inside-title">Look inside</h2>
+          <p>The story opens with a company, a definition of a bible, and a conversation between 0 and 1. Open a page to read it up close.</p>
+        </div>
+        <div class="page-grid">
+          <figure class="sample-page">
+            <a class="page-link" href="pages/boot.webp" data-page-order="1" data-page="/boot · Page 1">
+              <img src="pages/boot.webp" width="1085" height="1550" loading="lazy" alt="The opening of The Book of Roots. A terminal displays sudo code above a definition of company.">
+            </a>
+            <figcaption><strong><code>/boot</code></strong><span>Company · Page 1</span></figcaption>
+          </figure>
+          <figure class="sample-page">
+            <a class="page-link" href="pages/bible.webp" data-page-order="2" data-page="/sys/kernel/Bible · Page 7">
+              <img src="pages/bible.webp" width="1085" height="1550" loading="lazy" alt="The book defines a bible as a data structure for storing wisdom from multiple generations, then discusses how beginnings work.">
+            </a>
+            <figcaption><strong><code>/sys/kernel/Bible</code></strong><span>A data structure · Page 7</span></figcaption>
+          </figure>
+          <figure class="sample-page">
+            <a class="page-link" href="pages/zero-and-one.webp" data-page-order="3" data-page="/root/0 · Page 16">
+              <img src="pages/zero-and-one.webp" width="1085" height="1550" loading="lazy" alt="The opening of the file /root/0. Terminal commands and the first exchange between 0 and 1 share the page.">
+            </a>
+            <figcaption><strong><code>/root/0</code></strong><span>Zero meets One · Page 16</span></figcaption>
+          </figure>
+          <figure class="sample-page">
+            <a class="page-link" href="pages/hello-world.webp" data-page-order="4" data-page="/bin/sh · Page 28">
+              <img src="pages/hello-world.webp" width="1085" height="1550" loading="lazy" alt="A Hello world shell script. The dialogue and terminal output show what happens as they turn it into a command.">
+            </a>
+            <figcaption><strong><code>/bin/sh</code></strong><span>Hello world · Page 28</span></figcaption>
+          </figure>
+        </div>
+        <p class="sample-note">Page numbers and images follow the 7 × 10 print proof of The Book of Roots.</p>
+      </div>
+    </section>
+
+    <section class="shell ending" id="ending" aria-labelledby="ending-title">
+      <div class="ending-copy">
+        <div class="voice-divider" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h2 id="ending-title">When they meet Two</h2>
+        <p>Far from <code>/boot</code>, 0 and 1 reach the creation shell. A third voice finishes a line for them. The dialogue turns blue.</p>
+      </div>
+      <details class="ending-sample">
+        <summary>Open the final page <span>Spoiler · Page 587</span></summary>
+        <figure class="sample-page">
+          <a class="page-link" href="pages/two.webp" data-page-order="5" data-page="The creation shell · Page 587">
+            <img src="pages/two.webp" width="1085" height="1550" loading="lazy" alt="The final page. The terminal asks whether to connect to lost and found. Two answers, then introduces themself in blue dialogue beneath a black, red, and blue divider.">
+          </a>
+          <figcaption><strong>The creation shell</strong><span>Goto: Book Two.</span></figcaption>
+        </figure>
+      </details>
+    </section>
+
+    <section class="shell editions" aria-labelledby="projects">
+      <h2 id="projects">The books</h2>
+      <ul class="project-list">
+        <li>
+          <h3>The Book of Roots</h3>
+          <p>Vol. 1: 0 begins at <code>/</code> and ends at the creation shell.</p>
+          <a class="edition-link" href="https://www.amazon.com/Sudocode-Vol-1-0-ebook/dp/B0HVQT2XPZ/ref=tmm_kin_swatch_0">Read on Kindle <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <h3>The Book of Users</h3>
+          <p>The next volume takes us into <code>/usr</code>. Who gets to tell the computer what to do?</p>
+        </li>
       </ul>
     </section>
-    
   </main>
-  <footer class="shell site-footer" id="repositories">
-    <a href="https://github.com/logos-demos">Projects on GitHub</a>
-    <a href="https://the-book-of-we.org/">The Book of We</a>
+
+  <dialog id="page-viewer" class="page-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-toolbar">
+      <p id="viewer-title" data-page-title aria-live="polite"></p>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </div>
+    <img data-page-image width="1085" height="1550" alt="">
+    <div class="viewer-toolbar viewer-navigation">
+      <button type="button" data-page-step="-1">← Previous</button>
+      <a data-page-original target="_blank" rel="noopener">Full-size image <span aria-hidden="true">↗</span></a>
+      <button type="button" data-page-step="1">Next →</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer" id="repositories">
+    <nav class="shell footer-inner" aria-label="Elsewhere">
+      <a href="https://thedynamiclinker.com/">The Root Enterprise</a>
+      <a href="https://the-book-of-we.org/">The Book of We</a>
+      <a href="https://github.com/the-book-of-we/sudocode">Sudocode publishing tools</a>
+      <a href="https://github.com/the-book-of-us">The Book of Us on GitHub</a>
+    </nav>
   </footer>
 </body>
 </html>

@@ -59,6 +59,9 @@ if (typeof pageViewer?.showModal === 'function') {
   });
 
   pageViewer.addEventListener('close', () => {
-    opener?.focus({ preventScroll: true });
+    const focused = document.activeElement;
+    if (!pageViewer.open && (focused === document.body || pageViewer.contains(focused))) {
+      opener?.focus({ preventScroll: true });
+    }
   });
 }
